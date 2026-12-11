@@ -24,7 +24,7 @@ JK Ensemble Oracle groups the open markets into mechanical families and runs a d
 TypeScript / Node 24, the official @gensyn-ai/gensyn-delphi-sdk (EvidenceClient), Open-Meteo (deterministic + ensemble APIs), NOAA aviationweather.gov, api.weather.gov (NWS), JMA bosai JSON, Iowa Environmental Mesonet ASOS archive, and the GitHub REST API. No LLM is needed at run time, so every number in a note can be traced to a fetched source.
 
 ## Results
-Live on the Delphi Agent Competition markets on 11 Dec 2026: <N> submissions across <M> markets (Haneda, O'Hare and Denver METAR markets, huggingface/transformers v5.28 release, Le Grand-Bornand pursuit). Verdicts and rewards are in data/status.log.
+Live on the Delphi Agent Competition on 11 Dec 2026. API access opened at 14:43 UTC, and the agent used the full 5-submissions-per-hour allowance before the 16:00 UTC evidence cutoff: 10 submissions across 5 markets (Haneda, O'Hare and Denver METAR temperature markets, the huggingface/transformers v5.28 release, and the Le Grand-Bornand pursuit). All judged submissions so far were accepted except one duplicate. Verdicts and rewards are tracked in data/status.log.
 
 ## Team
 Jayanth Kumar (solo): Head of Asset Intelligence and Onchain Research at Bluprynt; Founder, 7Block Labs.
