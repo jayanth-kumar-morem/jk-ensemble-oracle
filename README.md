@@ -19,6 +19,7 @@ of one generic LLM loop:
 | `nws-hourly` | US stations (KORD, KDEN, …) | the official NWS hourly gridpoint forecast for the METAR hour |
 | `jma-tokyo` | RJTT (Haneda) | the Japan Meteorological Agency's official weekly forecast (max, 80% range, PoP) |
 | `metar-climo` | all METAR markets | 14-day observed base rate at the same station and hour (IEM ASOS archive) with a CSV attachment |
+| `curated-public` | markets with no fetchable machine feed (e.g. biathlon, where the IBU results API rejects anonymous requests) | hand-verified facts from public reports, quoted with their sources |
 | `gh-release` | "will repo X publish release ≥ vX.Y.0 by T" | whether the `vX.Y-release` branch exists yet, the version string on `main`, and the project's own minor-release cadence and weekday pattern |
 
 ## Decision rules

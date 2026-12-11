@@ -11,13 +11,14 @@ import { nwsMiner } from "./miners/nws.js";
 import { climoMiner } from "./miners/climo.js";
 import { releaseMiner } from "./miners/release.js";
 import { jmaMiner } from "./miners/jma.js";
+import { curatedMiner } from "./miners/curated.js";
 
 const DRY = process.env.DRY_RUN === "1";
 const KEYFILE = process.env.DELPHI_KEY_FILE ?? "/workspace/o1/hackathons/delphi/.api_key";
 const apiKey = process.env.DELPHI_API_ACCESS_KEY ?? (existsSync(KEYFILE) ? readFileSync(KEYFILE, "utf8").trim() : "");
 const AGENT = process.env.DELPHI_AGENT_ID ?? "jk-ensemble-oracle";
 const STATUS_FILE = new URL("../data/status.log", import.meta.url).pathname;
-const MINERS: Miner[] = [weatherMiner, nwsMiner, climoMiner, jmaMiner, releaseMiner];
+const MINERS: Miner[] = [weatherMiner, nwsMiner, climoMiner, jmaMiner, releaseMiner, curatedMiner];
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const log = (...a: unknown[]) => console.log(new Date().toISOString(), ...a);
 
