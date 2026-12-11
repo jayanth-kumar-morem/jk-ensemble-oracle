@@ -1,0 +1,9 @@
+node_modules/
+data/
+.env
+.env.*
+*.wallet.json
+.wallet.json
+.api_key
+*.key
+!.env.example
